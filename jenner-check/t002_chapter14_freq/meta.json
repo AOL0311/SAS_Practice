@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_chapter14_freq",
+  "source_file": "Chapter_14_Practice.sas",
+  "source_blob_sha": "6e33e4f90963142a27557f23be1d1142939b2542",
+  "source_commit": "4b603e2f640bb266d29a7c8ee9c3565cf692f4f6",
+  "notes": "Chapter 14 practice: PROC FREQ (color/size/door recoding + chi-square by age group) and a q1-q10 survey PROC FREQ/MEANS, plus a PROC SORT + PROC FREQ by sex*level. The script's two INFILE statements pointed at 'F:\\SAS_TUESDAY\\prefer_car.dat' and 'F:\\SAS_TUESDAY\\eval.dat' (local Windows paths); both files are already checked into this repo's assets/ directory, so the mechanical rewrite here inlines their real row content as DATALINES (all 30 rows of prefer_car.dat, all 10 rows of eval.dat) in place of the INFILE + external path. INPUT column specs, all IF/LENGTH/ARRAY logic, and PROC options are unchanged from the original."
+}

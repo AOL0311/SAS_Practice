@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-17T17:15:00Z",
+  "_captured_run_id": "r_ecdb6f081db04ac38cdc599310627281",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote cf (30 rows, 14 columns).",
+    "NOTE: Wrote cf_age (30 rows, 15 columns).",
+    "NOTE: Wrote df (20 rows, 6 columns).",
+    "NOTE: Wrote df_level (20 rows, 7 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

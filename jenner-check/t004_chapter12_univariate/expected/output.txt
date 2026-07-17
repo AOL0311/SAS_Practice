@@ -1,0 +1,290 @@
+
+  Obs  iv1  grade  iv2  sex  id  vocab  reading  spelling  capital  punc  usage  total1  maps  graphs  refer  total2  concepts  problem  total3  composite
+-----  ---  -----  ---  ---  --  -----  -------  --------  -------  ----  -----  ------  ----  ------  -----  ------  --------  -------  ------  ---------
+    1    1      4    1  1    1      28       21        32       28    44     28      33    30      31     47      36        35       25      30         30
+    2    1      4    1  2    2      32       25        34       48    48     30      40    40      34     27      34        42       32      37         34
+    3    1      4    1  2    3      34       36        38       46    43     20      37    42      34     33      36        33       44      38         36
+    4    1      4    1  2    4      34       50        38       41    51     40      42    53      34     49      45        49       42      46         43
+    5    1      4    1  1    5      37       30        37       46    47     42      43    53      44     40      46        50       45      48         41
+    6    1      4    1  1    6      37       37        43       46    50     34      43    42      40     42      41        41       47      44         40
+    7    1      4    1  1    7      41       46        43       42    63     42      48    53      47     52      51        53       44      48         47
+    8    1      4    1  1    8      43       44        38       46    50     49      46    63      58     51      57        64       55      60         50
+    9    1      4    1  1    9      44       53        53       57    61     53      56    53      44     57      51        66       57      62         53
+   10    1      4    1  1    10     46       43        57       48    61     48      54    47      52     57      52        48       50      49         49
+   11    1      4    2  1    11     26       30        32       29    24     30      29    38      44     40      41        33       29      31         31
+   12    1      4    2  2    12     28       30        33       44    51     23      38    44      37     39      40        42       40      41         35
+   13    1      4    2  2    13     30       22        24       32    22     23      25    23      27     47      32        25       38      32         28
+   14    1      4    2  2    14     32       33        33       35    43     42      38    44      37     37      39        50       47      48         38
+   15    1      4    2  2    15     34       37        21       32    39     25      29    51      31     45      42        45       44      44         37
+   16    1      4    2  2    16     36       43        38       41    41     38      40    44      47     44      45        39       40      40         41
+   17    1      4    2  2    17     39       44        47       33    39     46      41    40      49     40      44        39       35      37         41
+   18    1      4    2  2    18     43       45        30       29    20     30      27    40      31     39      37        39       32      36         38
+   19    1      4    2  2    19     46       36        45       50    44     28      42    38      34     44      39        46       45      46         42
+   20    1      4    2  2    20     46       46        51       48    47     49      49    40      40     42      41        49       42      46         46
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  punc
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                       44.400000    Sum Observations          888.000000
+Std Deviation              11.833939    Variance                  140.042105
+Skewness                   -0.636023    Kurtosis                    0.360929
+Uncorrected SS          42088.000000    Corrected SS             2660.800000
+Coeff Variation            26.653015    Std Error Mean              2.646149
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      44.400000  Std Deviation   11.833939
+Median    45.500000  Variance       140.042105
+Mode      39.000000  Range           43.000000
+
+     NOTE: The mode displayed is the smallest of 7 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      20.000000
+1%          20.000000
+5%          21.000000
+10%         23.000000
+25% Q1      40.000000
+50% Median  45.500000
+75% Q3      50.500000
+90%         61.000000
+95%         62.000000
+99%         63.000000
+100% Max    63.000000
+
+          Extreme Observations          
+
+Lowest               Highest            
+--------  ---------  --------  ---------
+Value     20.000000  Value     51.000000
+Value     22.000000  Value     51.000000
+Value     24.000000  Value     61.000000
+Value     39.000000  Value     61.000000
+Value     39.000000  Value     63.000000
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.914322222  0.077083471
+Kolmogorov-Smirnov  0.174081853  0.523395342
+Anderson-Darling    0.699152973     0.025
+Cramer-von Mises    0.109988544  0.542222299
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         16.779099618         0
+Sign                       10  0.000001907
+Signed Rank               210  0.000088611
+
+
+                    Stem Leaf                     #  Boxplot
+                 20 |0                      1  *
+                 21 |                       0  *
+                 22 |0                      1  *
+                 23 |                       0  *
+                 24 |0                      1  *
+                 25 |                       0  *
+                 26 |                       0   
+                 27 |                       0   
+                 28 |                       0   
+                 29 |                       0   
+                 30 |                       0   
+                 31 |                       0   
+                 32 |                       0   
+                 33 |                       0   
+                 34 |                       0   
+                 35 |                       0   
+                 36 |                       0   
+                 37 |                       0   
+                 38 |                       0   
+                 39 |00                     2   
+                 40 |                       0   
+                 41 |0                      1  |
+                 42 |                       0  |
+                 43 |00                     2  |
+                 44 |00                     2  |
+                 45 |                       0  +
+                 46 |                       0  |
+                 47 |00                     2  |
+                 48 |0                      1  |
+                 49 |                       0  |
+                 50 |00                     2  |
+                 51 |00                     2   
+                 52 |                       0   
+                 53 |                       0   
+                 54 |                       0   
+                 55 |                       0   
+                 56 |                       0   
+                 57 |                       0   
+                 58 |                       0   
+                 59 |                       0   
+                 60 |                       0   
+                 61 |00                     2   
+                 62 |                       0   
+                 63 |0                      1   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=punc
+           |     +-----+
+           |     |     |
+        39-----*-----63   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+        63+                                        +++ *
+          |                                    *++*
+          |                                  +++
+          |                               +++
+          |                             *+** *
+          |                          ***
+          |                     ****+
+          |                * **+++
+          |                 +++
+          |               ++
+          |            +++
+          |         +++
+          |      +++  *  *
+        20+   +++*
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+                                                The UNIVARIATE Procedure
+                                                      Variable:  x
+
+                                                        Moments
+
+N                                 30    Sum Weights                       30
+Mean                       -0.004976    Sum Observations           -0.149269
+Std Deviation               0.930420    Variance                    0.865681
+Skewness                    0.199492    Kurtosis                    0.863917
+Uncorrected SS             25.105497    Corrected SS               25.104754
+Coeff Variation        -18699.477888    Std Error Mean              0.169871
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      -0.004976  Std Deviation  0.930420
+Median     0.067456  Variance       0.865681
+Mode              .  Range          4.351165
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -2.015297
+1%          -2.015297
+5%          -1.832113
+10%         -0.912918
+25% Q1      -0.702006
+50% Median   0.067456
+75% Q3       0.389114
+90%          1.080295
+95%          1.771813
+99%          2.335868
+100% Max     2.335868
+
+         Extreme Observations          
+
+Lowest               Highest           
+--------  ---------  --------  --------
+Value     -2.015297  Value     0.810284
+Value     -1.832113  Value     0.944317
+Value     -0.932711  Value     1.216273
+Value     -0.893126  Value     1.771813
+Value     -0.854212  Value     2.335868
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.973943544  0.651643815
+Kolmogorov-Smirnov  0.102609771  0.878573287
+Anderson-Darling    0.33684528      0.15
+Cramer-von Mises    0.048927002  0.886273393
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         -0.029290794  0.97683332
+Sign                        1  0.855535552
+Signed Rank               -11  0.909930672
+
+
+                    Stem Leaf                     #  Boxplot
+                 -3 |9                      1  *
+                 -2 |1                      1   
+                 -1 |011122457789          12  +
+                  0 |0122233334689         13   
+                  1 |27                     2   
+                  2 |3                      1  *
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=x
+           |     +-----+
+           |     |     |
+        -2.0152973886559846-----*-----1.771812609451141   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+    2.3359+                                             *   ++
+          |                                             ++++
+          |                                         *+++
+          |                                      +*++
+          |                                  +++*
+          |                               +++**
+          |                          ********
+          |                       ***+
+          |                    ***+
+          |                ****
+          |           * *+*
+          |         ++++
+          |      +++*
+   -2.0153+  +++*
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_chapter11_means",
+  "source_file": "Chapter_11_Practice.sas",
+  "source_blob_sha": "17318a0d814be012cfbaea65f9a0f3f9f59abe2c",
+  "source_commit": "4b603e2f640bb266d29a7c8ee9c3565cf692f4f6",
+  "notes": "Chapter 11 practice, sections (1)-(3): PROC MEANS by grade/sex (with and without an explicit BY-group sort) on a column-input achievement-test dataset, plus PROC MEANS (MAX/MIN/MEAN/STD/NMISS) on a small score list. The script's INFILE statement pointed at 'F:\\SAS_TUESDAY\\achieve.dat' (a local Windows path); that file is already checked into this repo's assets/ directory, so the mechanical rewrite here inlines a 20-row real sample of achieve.dat as DATALINES in place of INFILE + external path, keeping the same fixed-column INPUT spec. Section (4) (PROC TTEST DATA=b) is dropped from this bundle: it references a dataset 'b' that is never created anywhere in the file -- an error in the original script's own logic (the comment above it, showing expected t-test output, matches the K dataset from section 3, so this looks like a copy/paste slip on the author's part) that real SAS 9.4 would also reject with 'dataset not found'; it is not a Jenner compatibility issue."
+}

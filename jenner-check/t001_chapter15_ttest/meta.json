@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_chapter15_ttest",
+  "source_file": "Chapter_15_Practice.sas",
+  "source_blob_sha": "160fcd9ba701eb64b6943b7fe2e0830fc4abd801",
+  "source_commit": "4b603e2f640bb266d29a7c8ee9c3565cf692f4f6",
+  "notes": "Chapter 15 practice: four independent PROC TTEST exercises, all against inline DATALINES (rannor-generated groups, a day/night shift score comparison, a paired swimming/jogging comparison, and a two-school score comparison). No external files or edits needed; runs byte-identical."
+}

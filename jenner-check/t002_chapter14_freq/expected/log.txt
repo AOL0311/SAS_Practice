@@ -1,0 +1,82 @@
+NOTE: Jenner v1.5.37 (build v1.5.37+886f95a5f1.20260717T051227Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA cf
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote cf (30 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_color.spec.json
+NOTE: ODS plot written: freq_size.spec.json
+NOTE: ODS plot written: freq_door.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA cf_age
+
+
+NOTE: Read 30 rows from cf.
+NOTE: Wrote cf_age (30 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_age_group_color.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_age_group_size.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_age_group_door.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA gf
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote gf (10 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_q1.spec.json
+NOTE: ODS plot written: freq_q2.spec.json
+NOTE: ODS plot written: freq_q3.spec.json
+NOTE: ODS plot written: freq_q4.spec.json
+NOTE: ODS plot written: freq_q5.spec.json
+NOTE: ODS plot written: freq_q6.spec.json
+NOTE: ODS plot written: freq_q7.spec.json
+NOTE: ODS plot written: freq_q8.spec.json
+NOTE: ODS plot written: freq_q9.spec.json
+NOTE: ODS plot written: freq_q10.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA df
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote df (20 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA df_level
+
+
+NOTE: Read 20 rows from df.
+NOTE: Wrote df_level (20 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=df_level
+
+NOTE: Read 20 rows from df_level.
+NOTE: Wrote df_level (20 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_sex_level.spec.json
+NOTE: PROC FREQ statement used.

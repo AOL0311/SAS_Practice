@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_chapter12_univariate",
+  "source_file": "Chapter_12_Practice.sas",
+  "source_blob_sha": "01c03292cc5cdb75a1502fcc6e1c08f47175e514",
+  "source_commit": "4b603e2f640bb266d29a7c8ee9c3565cf692f4f6",
+  "notes": "Chapter 12 practice: PROC UNIVARIATE (NORMAL PLOT) on the same column-input achievement-test dataset as Chapter 11, plus a second PROC UNIVARIATE on a RANNOR-generated random sample. The script's INFILE statement pointed at 'F:\\SAS_TUESDAY\\achieve.dat' (a local Windows path); that file is already checked into this repo's assets/ directory, so the mechanical rewrite here inlines the same 20-row real sample of achieve.dat as DATALINES in place of INFILE + external path, keeping the same fixed-column INPUT spec and the ODS SELECT / NORMAL PLOT options unchanged."
+}
