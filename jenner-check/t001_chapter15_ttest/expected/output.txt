@@ -1,0 +1,113 @@
+               The TTEST Procedure                
+                 Variable:  value                 
+
+group              N      Mean   Std Dev   Std Err
+----------  --------  --------  --------  --------
+1                 30   -0.0050    0.9304    0.1699
+2                 30   -0.0794    0.7305    0.1334
+Diff (1-2)              0.0744                    
+
+group       Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+1                 -0.3524   -0.0050         0.3424            0.7410    0.9304            1.2508
+2                 -0.3521   -0.0794         0.1934            0.5818    0.7305            0.9820
+Diff (1-2)        -0.3579    0.0744         0.5067            0.7081    0.8365            1.0221
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            58      0.34    0.7318
+Satterthwaite  Unequal        54.9      0.34    0.7318
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.62    0.1987
+
+               The TTEST Procedure                
+                 Variable:  score                 
+
+shift              N      Mean   Std Dev   Std Err
+----------  --------  --------  --------  --------
+day               10   78.6000    8.5920    2.7170
+night             10   83.8000    6.0148    1.9020
+Diff (1-2)             -5.2000                    
+
+shift       Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+day               72.4537   78.6000        84.7463            5.9099    8.5920           15.6856
+night             79.4973   83.8000        88.1027            4.1372    6.0148           10.9807
+Diff (1-2)       -12.1680   -5.2000         1.7680            5.6038    7.4162           10.9673
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            18     -1.57    0.1343
+Satterthwaite  Unequal        16.1     -1.57    0.1363
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      2.04    0.3029
+
+                     The TTEST Procedure                      
+                          Statistics                          
+
+Variable    Class              N      Mean   Std Dev   Std Err
+----------  ----------  --------  --------  --------  --------
+swimming    M                  8    1.1625    0.8911    0.3151
+swimming    F                  8    1.2375    0.8280    0.2927
+swimming    Diff (1-2)             -0.0750                    
+jogging     M                  8    0.4750    0.5825    0.2059
+jogging     F                  8    0.5375    0.4207    0.1487
+jogging     Diff (1-2)             -0.0625                    
+ball_games  M                  8    2.4500    1.1551    0.4084
+ball_games  F                  8    1.5750    0.8972    0.3172
+ball_games  Diff (1-2)              0.8750                    
+
+Variable    Method         Variances        DF   t Value  Pr > |t|
+----------  -------------  ---------  --------  --------  --------
+swimming    Pooled         Equal            14     -0.17    0.8641
+swimming    Satterthwaite  Unequal        13.9     -0.17    0.8641
+jogging     Pooled         Equal            14     -0.25    0.8092
+jogging     Satterthwaite  Unequal        12.7     -0.25    0.8096
+ball_games  Pooled         Equal            14      1.69    0.1128
+ball_games  Satterthwaite  Unequal        13.2      1.69    0.1141
+
+                   The TTEST Procedure                    
+          Paired Difference:  swimming - jogging          
+
+       N      Mean   Std Dev   Std Err   t Value  Pr > |t|
+--------  --------  --------  --------  --------  --------
+      16    0.6937    1.1625    0.2906      2.39    0.0306
+
+      DF   t Value  Pr > |t|
+--------  --------  --------
+      15      2.39    0.0306
+
+               The TTEST Procedure                
+                 Variable:  score                 
+
+school             N      Mean   Std Dev   Std Err
+----------  --------  --------  --------  --------
+JU                10   15.5400    5.1262    1.6211
+CU                10   15.0100    2.5714    0.8131
+Diff (1-2)              0.5300                    
+
+school      Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+JU                11.8729   15.5400        19.2071            3.5260    5.1262            9.3585
+CU                13.1705   15.0100        16.8495            1.7687    2.5714            4.6944
+Diff (1-2)        -3.2802    0.5300         4.3402            3.0642    4.0553            5.9970
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            18      0.29    0.7734
+Satterthwaite  Unequal        13.3      0.29    0.7746
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      3.97    0.0520
+

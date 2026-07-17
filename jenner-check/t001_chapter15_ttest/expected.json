@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-07-17T17:00:00Z",
+  "_captured_run_id": "r_ce876e7ef6744a5b83ffb8939c2b5688",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote of (60 rows, 3 columns).",
+    "NOTE: PROC TTEST data=of",
+    "NOTE: PROC TTEST data=wf",
+    "NOTE: PROC TTEST data=sf",
+    "NOTE: PROC TTEST data=bf"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

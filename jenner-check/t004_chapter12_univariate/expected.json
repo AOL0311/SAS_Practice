@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-07-17T18:00:00Z",
+  "_captured_run_id": "r_bc59b3a4f40b45408021a535fafe0073",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote df (20 rows, 20 columns).",
+    "NOTE: PROC PRINT completed: 20 observations printed, 20 variables",
+    "NOTE: Wrote random (30 rows, 2 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
